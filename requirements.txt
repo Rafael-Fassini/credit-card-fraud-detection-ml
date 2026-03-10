@@ -1,0 +1,13 @@
+pandas
+scikit-learn
+numpy
+matplotlib
+jupyter
+fastapi
+uvicorn[standard]
+mlflow
+pyarrow
+pyspark
+kagglehub
+seaborn
+cliffs_delta
